@@ -14,4 +14,7 @@
   * Recompute implementation score based on changes
   * Provide summary information on automated rules and results that change (e.g. let me see which results have been overridden)
 * Create CSV of summary results for inclusion in results
+  * Make CSV link available in Archived reports
+  * Make CSV link available in report views
+
 
