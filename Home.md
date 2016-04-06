@@ -1,13 +1,9 @@
-# Notes from CIC ITAG Meeting on April 6th
+# FAE Development Ideas
 
-## Shibboleth
-* Iowa
-* Penn State
-* Indiana
-* Northwestern
-* Minnesota
-* Purdue
+* Run report again and create a chart of progress
+* Report Manual Check results
+  * Mark rules as pass, fail or not applicable
+* Override rule results
+  * Change result from pass to fail or fail to pass
+* Create CSV of summary results for inclusion in results
 
-Reporting
-* Show changes in a website
-* 
