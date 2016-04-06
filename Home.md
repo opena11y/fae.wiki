@@ -2,8 +2,16 @@
 
 * Run report again and create a chart of progress
 * Report Manual Check results
-  * Mark rules as pass, fail or not applicable
+  * Pass
+  * Fail 
+  * Not applicable
+  * Recompute implementation score based on changes
+  * Provide summary information on manual check rules and results (e.g. let me see what has been manually evaluated)
 * Override rule results
-  * Change result from pass to fail or fail to pass
+  * Pass to Fail 
+  * Fail to Pass
+  * Notes on why the change
+  * Recompute implementation score based on changes
+  * Provide summary information on automated rules and results that change (e.g. let me see which results have been overridden)
 * Create CSV of summary results for inclusion in results
 
