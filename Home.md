@@ -1,7 +1,7 @@
 # FAE Development Ideas
 
-* Run report again and create a chart of progress
-* Report Manual Check results
+1. Run report again and create a chart of progress
+1. Report Manual Check results
   * Pass
   * Fail 
   * Not applicable
