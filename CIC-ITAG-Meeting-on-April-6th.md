@@ -9,6 +9,7 @@
 * Northwestern
 * Penn State
 * Purdue
+* Stanford
 
 Reporting
 * Show changes in a website
