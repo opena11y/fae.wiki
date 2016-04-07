@@ -16,5 +16,5 @@
 1. Create CSV of summary results for inclusion in results
   * Make CSV link available in Archived reports
   * Make CSV link available in report views
-
+1. Ability to archive reports from AInspector Sidebar in FAE 
 
