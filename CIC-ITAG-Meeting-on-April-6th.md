@@ -1,11 +1,13 @@
 # Notes from CIC ITAG Meeting on April 6th
 
 ## Shibboleth
-* Iowa
-* Penn State
+* Illinois
 * Indiana
-* Northwestern
+* Iowa
+* Michigan
 * Minnesota
+* Northwestern
+* Penn State
 * Purdue
 
 Reporting
