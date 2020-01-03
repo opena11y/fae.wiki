@@ -1,5 +1,3 @@
-# FAE Development Ideas
-
 1. Run report again and create a chart of progress
 1. Report Manual Check results
   * Pass
