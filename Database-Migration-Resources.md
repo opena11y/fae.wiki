@@ -4,6 +4,7 @@
 
 ## Restoring a Database
 
-1. Create an empty database before restoring
-1. <code>psql <em>dbname</em> < <em>filename</em> -U <em>username</em></code> 
+Create an empty database before restoring
+
+<code>psql <em>dbname</em> < <em>filename</em> -U <em>username</em></code> 
 
