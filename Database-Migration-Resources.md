@@ -10,7 +10,8 @@ Create an empty database before restoring.
 
 ## Copy between databases
 
-<code>pg_dump -h <em>host1</em> <em>dbname</em> -U <em>username1</em> | psql -h <em>host2</em> <em>dbname</em> -U <em>username2</em></code> 
+<code>PGPASSWORD=‘xxx' pg_dump -c -h localhost -U <em>username1</em>  <em>dbname</em> | PGPASSWORD=‘xxx' psql -h aitg.disability.illinois.edu -U <em>username1</em>  <em>dbname</em> </code>
+
 
 ## References
 1. [Chapter 24. Backup and Restore](https://www.postgresql.org/docs/9.4/backup.html)
