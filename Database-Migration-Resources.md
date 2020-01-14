@@ -10,7 +10,7 @@ Create an empty database before restoring.
 
 ## Copy between databases on different servers
 
-<code>PGPASSWORD=‘xxx' pg_dump -c -h localhost -U <em>username1</em>  <em>dbname</em> | PGPASSWORD=‘xxx' psql -h <em>domain</em> -U <em>username1</em>  <em>dbname</em> </code>
+<code>PGPASSWORD=‘xxx' pg_dump -c -h localhost -U <em>username1</em>  <em>dbname1</em> | PGPASSWORD=‘xxx' psql -h <em>domain</em> -U <em>username2</em>  <em>dbname2</em> </code>
 
 
 ## References
