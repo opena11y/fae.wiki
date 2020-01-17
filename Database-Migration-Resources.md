@@ -1,8 +1,8 @@
-## Copying a database
+## Saving a database to a file
 
 <code>pg_dump <em>dbname</em> > <em>filename</em> -U <em>username</em></code> 
 
-## Restoring a Database
+## Restoring a Database from a file
 
 Create an empty database before restoring.
 
