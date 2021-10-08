@@ -2,7 +2,7 @@ The [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (F
 
 ## Updated Resources
 * [Functional Accessibility Evaluator 2.2](https://fae.disability.illinois.edu) for spidering websites for accessibility features and issues.
-* [AInspector WCAG 1.1 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) browser extension.
+* [AInspector WCAG 1.1 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) browser extension to evaluate individual pages.
 
 ## Major Changes OpenAjax Library 1.2
 * Updated Widget rule references to use ARIA 1.2 spec, ARIA Authoring Practices, MDN resources for ARIA and Web Foundation references for ARIA.
