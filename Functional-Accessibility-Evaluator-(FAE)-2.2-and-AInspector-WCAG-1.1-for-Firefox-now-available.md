@@ -2,6 +2,7 @@ The [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (F
 
 ## Open Source Tools (Free to use)
 * [Functional Accessibility Evaluator 2.2](https://fae.disability.illinois.edu) for spidering websites for accessibility features and issues.<br/>URL: https://fae.disability.illinois.edu
+* [Functional Accessibility Evaluator 2.2 (Institutional Version)](https://fae.illinois.edu) for spidering websites for accessibility features and issues.<br/>URL: https://fae.illinois.edu
 * [AInspector WCAG 1.1 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) browser extension to evaluate individual pages.<br/>URL: https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/
 
 ## Major Changes OpenAjax Library 1.2
