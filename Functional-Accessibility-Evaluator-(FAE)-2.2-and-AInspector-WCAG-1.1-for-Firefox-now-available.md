@@ -6,7 +6,7 @@ The [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (F
 * [AInspector WCAG 1.1 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) browser extension to evaluate individual pages.<br/>URL: https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/
 
 ## Major Changes OpenAjax Library 1.2
-* Updated Widget rule references to use ARIA 1.2 spec, ARIA Authoring Practices, MDN resources for ARIA and Web Foundation references for ARIA.
+* Updated Widget rule references to use W3C WCAG 2.1 specification, W3C ARIA 1.2 specification, W3C ARIA Authoring Practices, MDN resources for ARIA and Web Foundation references for ARIA.
 * Updated references to remove references to iCITA website
 * Updated references to include W3C WAI Web Accessibility Tutorials
 * Updated regression tests based on ARIA 1.2 changes
