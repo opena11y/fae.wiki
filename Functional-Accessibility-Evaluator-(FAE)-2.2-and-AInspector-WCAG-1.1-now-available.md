@@ -1,9 +1,10 @@
 The [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (FAE) and [AInspector WCAG for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) are open source web accessibility evaluation and inspection tools developed by [DRES Accessible IT Group](https://accessibleit.disability.illinois.edu/) at the University of Illinois in Urbana/Champaign. The new version of FAE and AInspector WCAG are using the new version of the [OpenAjax Evaluation Library 1.2](https://github.com/ainspector/a11y-evaluation-library) that supports the requirements of [ARIA 1.2](https://www.w3.org/TR/wai-aria-1.2/) and [ARIA in HTML](https://www.w3.org/TR/html-aria/).
 
-[Functional Accessibility Evaluator 2.2](https://fae.disability.illinois.edu)
-[AInspector WCAG 1.1](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/)
+## Updated Resources
+* [Functional Accessibility Evaluator 2.2](https://fae.disability.illinois.edu)
+* [AInspector WCAG 1.1](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/)
 
-## Major Changes
+## Major Changes OpenAjax Library 1.2
 * Updated Widget rule references to use ARIA 1.2 spec, ARIA Authoring Practices, MDN resources for ARIA and Web Foundation references for ARIA.
 * Updated references to remove references to iCITA website
 * Updated references to include W3C WAI Web Accessibility Tutorials
