@@ -11,7 +11,7 @@ The use of the *Firefox Sidebar* is an important feature not available in the Ch
  
 ### Major New Features 
 * Export button in all views (Summary, Rule Results, Element Results) for saving evaluation results in either CSV or JSON file formats.
-* Element results view now provides significantly more detailed information on a particular element result.
+* Element results view now provides significantly more detailed information on a particular element.
 * Copy button for copying information in the Rule or Element views to the clipboard.
 * Keyboard shortcuts for Back, View, Export, Rerun and Copy buttons.
 * Text in the Rule or Element views is now "selectable" for copying to the clipboard.
@@ -19,9 +19,9 @@ The use of the *Firefox Sidebar* is an important feature not available in the Ch
 *Try them out and let us know what you think*
 
 ### Other Changes
-* Improved element highlight feature in rule result view.
-* Improved keyboard focus styling indicator to supprt high contrast modes.
-* Renamed extension from "AInspector WCAG" to "AInspector", since most people just call it AInspector
+* Improved element highlight feature in Element Results view.
+* Improved keyboard focus styling indicator to support high contrast modes.
+* Renamed extension from "AInspector WCAG" to "AInspector for Firefox" or simply "AInspector".
 * Removed ARIA Transitional ruleset from the options, since the reduced requirements are no relevant to modern web design. This change simplifies the user interface.
 
 ## Major Changes OpenA11y Evaluation Library 1.3
