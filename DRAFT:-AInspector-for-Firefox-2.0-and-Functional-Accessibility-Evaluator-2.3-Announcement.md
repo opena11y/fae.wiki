@@ -21,22 +21,21 @@ The use of the *Firefox Sidebar* is an important feature not available in the Ch
 ### Other Changes
 * Improved element highlight feature in Element Results view.
 * Improved keyboard focus styling indicator to support high contrast modes.
-* Renamed extension from "AInspector WCAG" to "AInspector for Firefox" or simply "AInspector".
-* Removed ARIA Transitional ruleset from the options, since the reduced requirements are no relevant to modern web design. This change simplifies the user interface.
+* Renamed extension from "AInspector WCAG" to "AInspector for Firefox".
+* Removed ARIA Transitional ruleset from the options, since the reduced requirements are no longer relevant to modern web design. This change simplifies the user interface.
 
 ## Major Changes OpenA11y Evaluation Library 1.3
-1. Added methods ElementResult object for use in AInspector Element Results view:
+1. Added methods to ElementResult object for use in AInspector Element Results view:
     * getTagName
     * getHTMLAttributes
     * getAriaAttributes
     * getAccessibleNameInfo
     * getColorContrastInfo
     * getVisibilityInfo
-2. Added support for analyzing custom elements with "open" shadow DOM.
-3. Added support for analaying SLOT element content.
-4. Updated WIDGET 16 to only require manual checking of custom elements with closed shadow DOMs.
-5. Fixed bugs with landmark rules related to header and footer elements.
-6. Removed ROLE_* rules from strict ruleset on role restrictions for certain HTML elements. The requirements are now part of the new HTML_3 rule which is more robust and is based on the ARIA in HTML specification requirements.
+1. Added support for analyzing custom elements with "open" shadow DOM, along with SLOT element content.
+1. Updated WIDGET 16 to only require manual checking of custom elements with closed shadow DOMs.
+1. Fixed bugs with landmark rules related to header and footer elements.
+1. Removed ROLE_* rules on that evaluated ARIA role restrictions for certain HTML elements. The requirements are now part of the new HTML_3 rule which is more robust and is based on the ARIA in HTML specification requirements.
 
 
 
