@@ -1,8 +1,8 @@
 The [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (FAE) and [AInspector 2.0 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) are open source web accessibility evaluation and inspection tools developed by [DRES Accessible IT Group](https://accessibleit.disability.illinois.edu/) at the University of Illinois in Urbana/Champaign. The new version of FAE and AInspector WCAG are using the new version of the [OpenAjax Evaluation Library 1.3](https://github.com/opena11y/evaluation-library) that supports the requirements of [ARIA 1.2](https://www.w3.org/TR/wai-aria-1.2/) and [ARIA in HTML](https://www.w3.org/TR/html-aria/) specifications.
 
 ## Open Source Tools (Free to use)
-* [Functional Accessibility Evaluator 2.3](https://fae.disability.illinois.edu) for spidering websites for accessibility features and issues.<br/>URL: https://fae.disability.illinois.edu
 * [AInspector 2.0 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) browser extension to evaluate individual pages.<br/>URL: https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/
+* [Functional Accessibility Evaluator 2.3](https://fae.disability.illinois.edu) for spidering websites for accessibility features and issues.<br/>URL: https://fae.disability.illinois.edu
 
 ## AInspector 2.0 for Firefox
 The use of the Firefox *Sidebar* is an important feature not available in the Chrome browser.  Once the sidebar is open it remains open automatically updating the evaluation as you select links or move to other tabs.   The evaluation can also be programmatically delayed to allow you to change the state of a web application (e.g. open a menu) and get an evaluation on the new state of the page.
