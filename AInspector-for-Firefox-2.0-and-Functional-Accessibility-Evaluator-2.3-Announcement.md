@@ -8,11 +8,13 @@ The [AInspector 2.0 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/
 The use of the Firefox *Sidebar* is an important feature not available in the Chrome browser.  Once the sidebar is open, it remains open, automatically updating the evaluation as you select links or move to other tabs.   The evaluation can also be programmatically delayed to allow you to change the state of a web application (e.g. open a menu) and get an evaluation on the new state of the page.
  
 ### Major New Features 
-* *Export* evaluation result in either CSV or JSON file formats.
-* Added *element results details* view in Rule Result view to provide more information on a particular element result.
-* Added *copy* rule or element information button to copy information to the clipboard.
-* Added user *keyboard shortcuts* for Back, View, Export, Rerun and Copy buttons.
+* Export evaluation result in either CSV or JSON file formats.
+* Added element results details view in Rule Result view to provide more information on a particular element result.
+* Added copy rule or element information button to copy information to the clipboard.
+* Added user *keyboard shortcuts for Back, View, Export, Rerun and Copy buttons.
 * Enabled text in the Rule or Element views to be "selectable" for copying to the clipboard.
+
+*Try them out and let us know what you think*
 
 ### Other Changes
 * Improved element highlight feature in rule result view.
