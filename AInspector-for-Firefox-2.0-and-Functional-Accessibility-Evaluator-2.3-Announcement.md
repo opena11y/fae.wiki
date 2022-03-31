@@ -4,20 +4,19 @@ The [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (F
 * [Functional Accessibility Evaluator 2.3](https://fae.disability.illinois.edu) for spidering websites for accessibility features and issues.<br/>URL: https://fae.disability.illinois.edu
 * [AInspector 2.0 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) browser extension to evaluate individual pages.<br/>URL: https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/
 
-## Major Changes OpenAjax Library 1.3
-* Updated Widget rule references to use W3C WCAG 2.1 specification, W3C ARIA 1.2 specification, W3C ARIA Authoring Practices, MDN resources for ARIA and Web Foundation references for ARIA.
-* Updated references to remove references to iCITA website.
-* Updated references to include W3C WAI Web Accessibility Tutorials.
-* Updated regression tests based on ARIA 1.2 changes.
-* Fixed bugs in CONTROL 11 rule on unique names for submit and reset buttons when there are multiple forms.
-* Fixed bugs in WIDGET 7 rule on owned elements.
-* Fixed bugs in WIDGET 8 rule related to being owned by another element.
-* Fixed bugs in WIDGET 9 rule related to having required parent roles.
-* Fixed bugs in WIDGET 10 rule related to range control attributes.
-* Changed WIDGET 13 to test for name prohibited requirement (from prohibiting any ARIA markup and this original rule was not included in any rulesets).
-* Added HTML 3 rule to support W3C ARIA in HTML specification.
-* Added WIDGET 15 rule to test for use of deprecated ARIA states and properties on selected roles.
-* Added WIDGET 16 rule to raise awareness of web components being used on a page and the need for manual checking.
+## Major Changes OpenA11y Evaluation Library 1.3
+1. Added methods ElementResult object for use in AInspector Element Results view:
+    * getTagName
+    * getHTMLAttributes
+    * getAriaAttributes
+    * getAccessibleNameInfo
+    * getColorContrastInfo
+    * getVisibilityInfo
+2. Added support for analyzing custom elements with "open" shadow DOM
+3. Added support for analaying SLOT element content
+4. Updated WIDGET 16 to only require manual checking of custom elements with closed shadow DOMs
+5. Fixed bugs with landmark rules related to header and footer elements
+6. Removed ROLE_* rules from strict ruleset on role restrictions for certain HTML elements. The requirements are now part of the new HTML_3 rule which is more robust and is based on the ARIA in HTML specification requirements.
 
 
 
