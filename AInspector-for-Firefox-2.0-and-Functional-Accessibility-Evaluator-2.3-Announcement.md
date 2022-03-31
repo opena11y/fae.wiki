@@ -7,7 +7,7 @@ The [AInspector 2.0 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/
 ## AInspector 2.0 for Firefox
 
 ### Importance of Sidebar
-The use of the Firefox *Sidebar* is an important feature not available in the Chrome browser.  Once the sidebar is open, it remains open, automatically updating the evaluation as you select links or move to other tabs.   The evaluation can also be programmatically delayed to allow you to change the state of a web application (e.g. open a menu) and get an evaluation on the new state of the page.
+The use of the Firefox *Sidebar* is an important feature not available in the Chrome browser.  Once the sidebar is open, it remains open, automatically updating the evaluation as you select links or move to other tabs.   The evaluation can optionally be delayed to allow you to change the state of a web application (e.g. open a menu) and get an evaluation on the new state of the page.
  
 ### Major New Features 
 * Export evaluation result in either CSV or JSON file formats.
