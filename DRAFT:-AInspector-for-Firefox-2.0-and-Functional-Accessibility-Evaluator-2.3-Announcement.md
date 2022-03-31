@@ -2,6 +2,8 @@ Subject line: New versions of open source web accessibility tools AInspector and
 
 New versions of [AInspector](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) for Firefox and the [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (FAE) are now available. These open source web accessibility evaluation and inspection tools were developed by the [DRES Accessible IT Group](https://accessibleit.disability.illinois.edu/) at the University of Illinois Urbana-Champaign. Both new versions (AInspector 2.0 and FAE 2.3) utilize an updated version of the [OpenA11y Evaluation Library 1.3](https://github.com/opena11y/evaluation-library) that supports the requirements of the [ARIA 1.2](https://www.w3.org/TR/wai-aria-1.2/) and [ARIA in HTML](https://www.w3.org/TR/html-aria/) specifications.
 
+*NOTE: Please feel free to share this information with anyone you think might be interested.*
+
 ## Open Source Tools (Free to use)
 * [AInspector for Firefox 2.0](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/): a browser extension for evaluating individual pages.<br/>URL: https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/
 * [Functional Accessibility Evaluator 2.3](https://fae.disability.illinois.edu): a web application for evaluating pages in a website.<br/>URL: https://fae.disability.illinois.edu
