@@ -5,7 +5,7 @@ The [Functional Accessibility Evaluator](https://fae.disability.illinois.edu) (F
 * [AInspector 2.0 for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/) browser extension to evaluate individual pages.<br/>URL: https://addons.mozilla.org/en-US/firefox/addon/ainspector-wcag/
 
 ## Major Changes AInspector 2.0 for Firefox
-The use of the Firefox '''Sidebar''' is an important feature hat is not available in the Chrome browser.  Once the sidebar is open it remains open as you update the page or move to other tabs.   The evaluation is automatically updated as new pages load to your change tabs. 
+The use of the Firefox *Sidebar* is an important feature hat is not available in the Chrome browser.  Once the sidebar is open it remains open as you update the page or move to other tabs.   The evaluation is automatically updated as new pages load to your change tabs. 
 * Renamed extension from "AInspector WCAG" to "AInspector", since most people just call it AInspector
 * Removed ARIA Transitional ruleset from the options, since the reduced requirements are no relevant to modern web design. This change simplifies the user interface.
 * Export evaluation result in either CSV or JSON file formats.
