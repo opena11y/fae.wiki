@@ -25,7 +25,7 @@ The use of the *Firefox Sidebar* is an important feature not available in the Ch
 * Removed ARIA Transitional ruleset from the options, since the reduced requirements are no longer relevant to modern web design. This change simplifies the user interface.
 
 ## Major Changes OpenA11y Evaluation Library 1.3
-1. Added methods to ElementResult object for use in AInspector Element Results view:
+1. Added methods to the ElementResult object for use in AInspector Element Results view:
     * getTagName
     * getHTMLAttributes
     * getAriaAttributes
@@ -35,7 +35,7 @@ The use of the *Firefox Sidebar* is an important feature not available in the Ch
 1. Added support for analyzing custom elements with "open" shadow DOM, along with SLOT element content.
 1. Updated WIDGET 16 to only require manual checking of custom elements with closed shadow DOMs.
 1. Fixed bugs with landmark rules related to header and footer elements.
-1. Removed ROLE_* rules on that evaluated ARIA role restrictions for certain HTML elements. The requirements are now part of the new HTML_3 rule which is more robust and is based on the ARIA in HTML specification requirements.
+1. Removed ROLE_* rules that evaluated ARIA role restrictions for certain HTML elements. The requirements are now part of the new HTML_3 rule which is more robust and is based on the ARIA in HTML specification requirements.
 
 
 
