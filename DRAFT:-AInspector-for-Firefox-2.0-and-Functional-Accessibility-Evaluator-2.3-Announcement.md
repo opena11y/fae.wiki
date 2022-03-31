@@ -26,7 +26,7 @@ The use of the *Firefox Sidebar* is an important feature not available in the Ch
 * Renamed extension from "AInspector WCAG" to "AInspector for Firefox".
 * Removed ARIA Transitional ruleset from the options, since the reduced requirements are no longer relevant to modern web design. This change simplifies the user interface.
 
-## Major Changes OpenA11y Evaluation Library 1.3
+## Major Changes in the OpenA11y Evaluation Library 1.3
 1. Added methods to the ElementResult object for use in AInspector Element Results view:
     * getTagName
     * getHTMLAttributes
