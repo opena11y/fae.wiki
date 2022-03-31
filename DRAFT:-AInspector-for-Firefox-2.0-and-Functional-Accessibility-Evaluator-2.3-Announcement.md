@@ -18,7 +18,7 @@ The use of the *Firefox Sidebar* is an important feature not available in the Ch
 * Keyboard shortcuts for Back, View, Export, Rerun and Copy buttons.
 * Text in the Rule or Element views is now "selectable" for copying to the clipboard.
 
-*Try them out and let us know what you think*
+*Try them out and let us know what you think!*
 
 ### Other Changes
 * Improved element highlight feature in Element Results view.
